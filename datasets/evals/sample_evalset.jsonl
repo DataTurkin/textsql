@@ -1,0 +1,1 @@
+{"question":"сколько клиентов в сегменте gold за октябрь 2025?", "checks":[{"type":"must_use_columns","value":["segment_cd","created_dt"]}]}

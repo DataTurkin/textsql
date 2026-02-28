@@ -1,0 +1,192 @@
+{"table": "dict_account_guaarantee_type", "schema": "DDS", "description": "Ставки центробанка по кредитам"}
+{"table": "guarantee_hub", "schema": "DDS"}
+{"table": "hub_account", "schema": "DDS", "description": "Хаб для бухгалтерской информации: счета, остатки"}
+{"table": "hub_applic", "schema": "DDS", "description": "Хаб Application содержит натуральные и суррогатные ключи всех заявок и связанной информации"}
+{"table": "hub_attracted_funding", "schema": "DDS"}
+{"table": "hub_branch", "schema": "DDS"}
+{"table": "hub_card", "schema": "DDS"}
+{"table": "hub_coll_obj", "schema": "DDS", "description": "Объекты собственности, включая залоги по кредитам"}
+{"table": "hub_contract", "schema": "DDS"}
+{"table": "hub_deposit", "schema": "DDS"}
+{"table": "hub_division", "schema": "DDS"}
+{"table": "hub_document", "schema": "DDS", "description": "Хаб Document содержит натуральные и суррогатные ключи всех документов"}
+{"table": "hub_loan_agmt", "schema": "DDS", "description": "Хаб по кредитной информации: Договоры, графики платежей"}
+{"table": "hub_location", "schema": "DDS", "description": "Таблица-хаб для всей адресной/контактной информации"}
+{"table": "lnk_acc_ln_agmt", "schema": "DDS"}
+{"table": "lnk_acc_party", "schema": "DDS"}
+{"table": "lnk_acc_pass_int_par", "schema": "DDS"}
+{"table": "lnk_account_account", "schema": "DDS"}
+{"table": "lnk_account_bal", "schema": "DDS", "description": "Обороты и остатки по счетам"}
+{"table": "lnk_account_branch", "schema": "DDS"}
+{"table": "lnk_account_deposit", "schema": "DDS"}
+{"table": "lnk_accout_guaarantee", "schema": "DDS", "description": "Связь гарантий со счетом"}
+{"table": "lnk_applic_applic", "schema": "DDS"}
+{"table": "lnk_applic_branch", "schema": "DDS"}
+{"table": "lnk_applic_document", "schema": "DDS"}
+{"table": "lnk_applic_party", "schema": "DDS"}
+{"table": "lnk_arrest_acc_saldo", "schema": "DDS", "description": "Арестованные счета\\n"}
+{"table": "lnk_attracted_funding_branch", "schema": "DDS"}
+{"table": "lnk_attracted_funding_deposit", "schema": "DDS"}
+{"table": "lnk_attracted_funding_party", "schema": "DDS"}
+{"table": "lnk_branch_coll_obj", "schema": "DDS"}
+{"table": "lnk_branch_location", "schema": "DDS"}
+{"table": "lnk_calday_sched", "schema": "DDS"}
+{"table": "lnk_card_account", "schema": "DDS"}
+{"table": "lnk_card_branch", "schema": "DDS"}
+{"table": "lnk_card_party", "schema": "DDS"}
+{"table": "lnk_coll_obj_account", "schema": "DDS"}
+{"table": "lnk_coll_obj_document", "schema": "DDS"}
+{"table": "lnk_coll_obj_location", "schema": "DDS"}
+{"table": "lnk_coll_obj_party", "schema": "DDS"}
+{"table": "lnk_contract_account", "schema": "DDS"}
+{"table": "lnk_contract_letter_of_credit", "schema": "DDS"}
+{"table": "lnk_contract_party", "schema": "DDS"}
+{"table": "lnk_deposit_branch", "schema": "DDS"}
+{"table": "lnk_deposit_fl_prod", "schema": "DDS"}
+{"table": "lnk_deposit_fl_rate", "schema": "DDS"}
+{"table": "lnk_deposit_party", "schema": "DDS"}
+{"table": "lnk_deposit_ul_donor", "schema": "DDS"}
+{"table": "lnk_deposit_ul_paym_sched", "schema": "DDS"}
+{"table": "lnk_deposit_ul_rate", "schema": "DDS"}
+{"table": "lnk_dim_applic_income", "schema": "DDS"}
+{"table": "lnk_dim_paym_schedule", "schema": "DDS", "description": "График платежей: Детали"}
+{"table": "lnk_division_branch", "schema": "DDS"}
+{"table": "lnk_division_deposit", "schema": "DDS"}
+{"table": "lnk_division_division", "schema": "DDS"}
+{"table": "lnk_division_location", "schema": "DDS"}
+{"table": "lnk_division_party", "schema": "DDS"}
+{"table": "lnk_document_party", "schema": "DDS"}
+{"table": "lnk_exch_rate", "schema": "DDS", "description": "Курсы валют"}
+{"table": "lnk_exch_rate_cb", "schema": "DDS", "description": "Курсы валют"}
+{"table": "lnk_guar_paym_sched", "schema": "DDS"}
+{"table": "lnk_loan_agmt_add", "schema": "DDS"}
+{"table": "lnk_loan_agmt_add_param", "schema": "DDS"}
+{"table": "lnk_loan_agmt_applic", "schema": "DDS"}
+{"table": "lnk_loan_agmt_branch", "schema": "DDS"}
+{"table": "lnk_loan_agmt_coll_obj", "schema": "DDS"}
+{"table": "lnk_loan_agmt_doc", "schema": "DDS"}
+{"table": "lnk_loan_agmt_party", "schema": "DDS"}
+{"table": "lnk_loan_agmt_rate", "schema": "DDS"}
+{"table": "lnk_party_branch", "schema": "DDS"}
+{"table": "lnk_party_location", "schema": "DDS"}
+{"table": "lnk_party_party", "schema": "DDS"}
+{"table": "lnk_salary_customer_crm", "schema": "DDS", "description": "Кастомеры в crm"}
+{"table": "lnk_salary_customer_crm_request_asbt", "schema": "DDS", "description": "Запрос в asbt по зарплате кастомера в crm"}
+{"table": "lnk_salary_customer_crm_request_uzasbo", "schema": "DDS", "description": "Запрос в uzasbo по зарплате кастомера в crm"}
+{"table": "lnk_salary_customer_crm_request_xalqbank", "schema": "DDS", "description": "Запрос в xalqbank по зарплате кастомера в crm"}
+{"table": "lnk_trans_deposit_operation", "schema": "DDS", "description": "Операции по депозитам физ. лиц, открытым в сберкассах"}
+{"table": "lnk_transaction", "schema": "DDS", "description": "Транзакции"}
+{"table": "party_hub", "schema": "DDS", "description": "Хаб Party содержит натуральные и суррогатные ключи всех вовлеченных сторон. "}
+{"table": "sat_account", "schema": "DDS", "description": "Информация о счетах"}
+{"table": "sat_account_external_bank", "schema": "DDS", "description": "Информация о счетах, открытых во внешнем банке"}
+{"table": "sat_account_passive_interest_params", "schema": "DDS", "description": "Пассивные счета"}
+{"table": "sat_account_treasury", "schema": "DDS", "description": "Информация о счетах казначейства"}
+{"table": "sat_applic", "schema": "DDS", "description": "Заявки"}
+{"table": "sat_applic_action_crm", "schema": "DDS", "description": "Офлайн заявки в CRM - общая информация"}
+{"table": "sat_applic_action_response_katm_crm", "schema": "DDS", "description": "Офлайн заявки в CRM данные полученые от KATM"}
+{"table": "sat_applic_action_response_scoring_result_crm", "schema": "DDS", "description": "Офлайн заявки в CRM - результат скоринга"}
+{"table": "sat_applic_action_sponsor_crm", "schema": "DDS", "description": "Офлайн заявки в CRM - данные поручителя"}
+{"table": "sat_applic_action_trust_insurance_crm", "schema": "DDS", "description": "Офлайн заявки в CRM - данные по страховке"}
+{"table": "sat_applic_action_vip_info_crm", "schema": "DDS", "description": "Офлайн заявки в CRM - актуальные данные в момент формирования заявки по VIP клиенту"}
+{"table": "sat_applic_agri_contract", "schema": "DDS"}
+{"table": "sat_applic_online_crm", "schema": "DDS", "description": "Онлайн заявки в CRM - общая информация"}
+{"table": "sat_applic_online_party_data_crm", "schema": "DDS", "description": "Онлайн заявки в CRM - актуальные данные клиента на момент формирования заявки"}
+{"table": "sat_applic_online_result_crm", "schema": "DDS", "description": "Онлайн заявки в CRM - итоговые данные после рассмотрения заявки"}
+{"table": "sat_applic_paym_sched", "schema": "DDS"}
+{"table": "sat_application_online_crm_copy", "schema": "DDS", "description": "Онлайн заявки в CRM"}
+{"table": "sat_attracted_funding", "schema": "DDS", "description": "Организации международного финансирования с анкетными данными кредитной линии"}
+{"table": "sat_branch", "schema": "DDS", "description": "Информация по филиалам банков"}
+{"table": "sat_calday_sched", "schema": "DDS"}
+{"table": "sat_card_humo", "schema": "DDS", "description": "Карты HUMO"}
+{"table": "sat_card_international", "schema": "DDS", "description": "Международные карты Visa, Mastercard, UnionPay"}
+{"table": "sat_card_uzcard", "schema": "DDS"}
+{"table": "sat_coll_obj", "schema": "DDS", "description": "Информация о залоге"}
+{"table": "sat_coll_obj_depositor", "schema": "DDS", "description": "Информация по залогодателям"}
+{"table": "sat_coll_obj_equipment", "schema": "DDS", "description": "Оборудование"}
+{"table": "sat_coll_obj_real_estate", "schema": "DDS", "description": "Объекты недвижимости"}
+{"table": "sat_coll_obj_securities", "schema": "DDS", "description": "Ценные бумаги"}
+{"table": "sat_coll_obj_vehicle", "schema": "DDS", "description": "Транспортные средства"}
+{"table": "sat_contract", "schema": "DDS", "description": "Контракты\\n"}
+{"table": "sat_contract_letter_of_credit", "schema": "DDS", "description": "Аккредитивы"}
+{"table": "sat_deposit_fl", "schema": "DDS", "description": "Депозиты физ. лиц открытые в сберкассах"}
+{"table": "sat_deposit_fl_rate", "schema": "DDS", "description": "Проценты по депозитам физ. лиц, открытым в сберкассах"}
+{"table": "sat_deposit_prod_fl", "schema": "DDS", "description": "Вклады (данные из сберкассы)"}
+{"table": "sat_deposit_ul", "schema": "DDS", "description": "Депозиты юр. лиц"}
+{"table": "sat_deposit_ul_donor", "schema": "DDS", "description": "Источник финансирования депозита юр. лиц"}
+{"table": "sat_deposit_ul_paym_sched", "schema": "DDS"}
+{"table": "sat_deposit_ul_rate", "schema": "DDS", "description": "Проценты депозитов юр.лиц"}
+{"table": "sat_dict_acc_mask", "schema": "DDS", "description": "Маски счетов"}
+{"table": "sat_dict_industry", "schema": "DDS", "description": "Справочник ОКЭД/ОКОНХ"}
+{"table": "sat_dict_loan_rate_cb", "schema": "DDS", "description": "Ставки центробанка по кредитам"}
+{"table": "sat_dict_rid", "schema": "DDS", "description": "Справочник по RID"}
+{"table": "sat_dict_value", "schema": "DDS", "description": "Справочник справочников"}
+{"table": "sat_division_savings_bank", "schema": "DDS", "description": "Сберегательная касса"}
+{"table": "sat_division_structure", "schema": "DDS", "description": "Организационная структура Ipoteka на основании данных сберкасс"}
+{"table": "sat_document_act", "schema": "DDS", "description": "Нормативно-правовые акты"}
+{"table": "sat_document_dul", "schema": "DDS"}
+{"table": "sat_fin_org", "schema": "DDS", "description": "Финансовые организации"}
+{"table": "sat_guarantee", "schema": "DDS", "description": "Гарантии"}
+{"table": "sat_guarantee_paym_sched", "schema": "DDS", "description": "График погашений по гарантия - детализация"}
+{"table": "sat_loan_agmt", "schema": "DDS", "description": "Кредитные договора\\n"}
+{"table": "sat_loan_agmt_add", "schema": "DDS", "description": "Доп. соглашения"}
+{"table": "sat_loan_agmt_add_params", "schema": "DDS", "description": "Параметры доп. соглашений"}
+{"table": "sat_loan_agmt_agri_contract", "schema": "DDS"}
+{"table": "sat_loan_agmt_card", "schema": "DDS"}
+{"table": "sat_loan_agmt_condition_change", "schema": "DDS", "description": "Информация об изменениях условий по кредитному договору"}
+{"table": "sat_loan_agmt_general", "schema": "DDS", "description": "Генеральные соглашения"}
+{"table": "sat_loan_agmt_paym_sched_dtl", "schema": "DDS", "description": "График платежей: Основная информация"}
+{"table": "sat_loan_agmt_rate", "schema": "DDS", "description": "Процентные ставки"}
+{"table": "sat_loan_agmt_soc_impact\n", "schema": "DDS"}
+{"table": "sat_location_address", "schema": "DDS", "description": "Информация об адресных объектах"}
+{"table": "sat_location_elec_address", "schema": "DDS", "description": "Информация об электронных адресах (телефоны, емейлы)"}
+{"table": "sat_party_attracted_funding_org", "schema": "DDS", "description": "Организации международного финансирования"}
+{"table": "sat_party_cardholder_humo", "schema": "DDS", "description": "Держатели Humo карт"}
+{"table": "sat_party_cardholder_international", "schema": "DDS", "description": "Держатели международны карт"}
+{"table": "sat_party_cardholder_uzcard", "schema": "DDS", "description": "Держатели Uzcard карт"}
+{"table": "sat_party_client", "schema": "DDS", "description": "Клиенты"}
+{"table": "sat_party_client_crm", "schema": "DDS", "description": "Клиенты CRM"}
+{"table": "sat_party_employee", "schema": "DDS", "description": "Пользователи банковской системы"}
+{"table": "sat_party_fl", "schema": "DDS", "description": "Информация о ФЛ"}
+{"table": "sat_party_foreign_partner", "schema": "DDS", "description": "Иностранные партнеры"}
+{"table": "sat_party_saving_bank_client", "schema": "DDS", "description": "Клиенты сберкассы"}
+{"table": "sat_party_ul", "schema": "DDS", "description": "Информация о ЮЛ"}
+{"table": "sat_party_ul_officers", "schema": "DDS"}
+{"table": "dim_account", "schema": "ADS", "description": "Счета"}
+{"table": "dim_account_external", "schema": "ADS", "description": "Счета, открытые во внешних банках"}
+{"table": "dim_account_passive_param", "schema": "ADS", "description": "Параметры пассивных счетов"}
+{"table": "dim_applic", "schema": "ADS"}
+{"table": "dim_attracted_funding", "schema": "ADS", "description": "Организации международного финансирования с анкетными данными кредитной линии"}
+{"table": "dim_attracted_funding_org", "schema": "ADS"}
+{"table": "dim_bank_branch", "schema": "ADS", "description": "Филиалы"}
+{"table": "dim_bridge_account_2_account_passive_param", "schema": "ADS", "description": "Связь между счетами и параметрами пассивных счетов"}
+{"table": "dim_bridge_account_2_collateral", "schema": "ADS", "description": "Связь между счетами и залогами"}
+{"table": "dim_bridge_account_2_letter_of_credit", "schema": "ADS", "description": "Связь между счетами и аккредитивами"}
+{"table": "dim_bridge_deposit_2_account", "schema": "ADS", "description": "Связь между депозитами и счетами"}
+{"table": "dim_bridge_guarantee_2_account", "schema": "ADS", "description": "Связь между гарантиями и счетами"}
+{"table": "dim_bridge_loan_2_account", "schema": "ADS", "description": "Связь между кредитами и счетами"}
+{"table": "dim_bridge_loan_2_applic", "schema": "ADS"}
+{"table": "dim_bridge_loan_2_collateral", "schema": "ADS", "description": "Связь между кредитами и залогами"}
+{"table": "dim_calendar", "schema": "ADS", "description": "Календарь"}
+{"table": "dim_client", "schema": "ADS", "description": "Клиенты"}
+{"table": "dim_client_contact", "schema": "ADS", "description": "Контактная информация клиентов (телефоны, емейлы и т.п.)"}
+{"table": "dim_collateral", "schema": "ADS", "description": "Залоги"}
+{"table": "dim_dep_fl_account", "schema": "ADS", "description": "Депозиты физ.лиц, открытые в сбер.кассах"}
+{"table": "dim_deposit_fl", "schema": "ADS", "description": "Депозиты физ. лиц открытые в сберкассах\\n"}
+{"table": "dim_deposit_fl_v1", "schema": "ADS", "description": "Депозиты физических лиц [Устаревшая]\\n"}
+{"table": "dim_deposit_ul", "schema": "ADS", "description": "Депозиты юридических лиц"}
+{"table": "dim_deposit_ul_donor", "schema": "ADS", "description": "Источник финансирования депозита юр. лиц"}
+{"table": "dim_deposit_ul_paym_schedule", "schema": "ADS", "description": "График погашения депозиты юридических лиц"}
+{"table": "dim_deposit_ul_rate", "schema": "ADS", "description": "Проценты депозитов юр.лиц"}
+{"table": "dim_guarantee", "schema": "ADS", "description": "Гарантии"}
+{"table": "dim_guarantee_paym_schedule", "schema": "ADS", "description": "Графики гарантий"}
+{"table": "dim_letter_of_credit", "schema": "ADS", "description": "Аккредитивы"}
+{"table": "dim_loan_agmt_paym_schedule", "schema": "ADS", "description": "График погашения кредиты"}
+{"table": "dim_loan_agreement", "schema": "ADS", "description": "Кредиты"}
+{"table": "dim_loan_rate_cb", "schema": "ADS", "description": "Ставка ЦБ по кредитам "}
+{"table": "dim_saving_bank_client", "schema": "ADS"}
+{"table": "fact_account_activity_dates", "schema": "ADS"}
+{"table": "fact_account_balance", "schema": "ADS", "description": "Остатки по счетам"}
+{"table": "fact_deposit_fl_operation", "schema": "ADS", "description": "Операции по депозитам физ. лиц, открытым в сберкассах"}
+{"table": "fact_exch_rate", "schema": "ADS", "description": "Курсы валют"}
+{"table": "fact_loan_portfolio", "schema": "ADS", "description": "Кредитный портфель"}
+{"table": "fact_transaction", "schema": "ADS", "description": "Транзакции"}

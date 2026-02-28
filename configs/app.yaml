@@ -1,0 +1,21 @@
+server:
+  host: 0.0.0.0
+  port: ${APP_PORT:8080}
+
+llm:
+  base_url: ${LLM_BASE_URL}
+  api_key: ${LLM_API_KEY}
+  model: ${LLM_MODEL}
+  temperature: 0.1
+  top_p: 0.9
+  max_tokens: 1024
+
+execution:
+  dialect: ${EXECUTION_DIALECT:postgres}
+  postgres_dsn: ${PG_DSN:}
+  statement_timeout_ms: 15000
+
+retrieval:
+  qdrant_url: ${QDRANT_URL}
+  meili_url: ${MEILI_URL}
+  meili_key: ${MEILI_MASTER_KEY}

@@ -1,0 +1,7 @@
+dialect: postgres
+allowed_schemas: ["ADS", "DM", "ODS"]
+force_limit: 1000
+require_time_filter:
+  tables: ["fact_*", "trx_*"]
+  column_candidates: ["created_dt", "oper_dt", "load_dttm"]
+denylist_keywords: ["INSERT", "UPDATE", "DELETE", "DROP", "TRUNCATE", "COPY"]

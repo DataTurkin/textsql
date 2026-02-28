@@ -1,0 +1,77 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    ports: ["6333:6333", "6334:6334"]
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.8
+    environment:
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_ENV: "development"
+      MEILI_MASTER_KEY: "meili_dev_key"
+    ports: ["7700:7700"]
+    volumes:
+      - meili_data:/meili_data
+
+  greenplum:
+    image: woblerr/greenplum:6.27.1
+    environment:
+      GREENPLUM_PASSWORD: readonly
+      GREENPLUM_DATABASE_NAME: dwh
+      GREENPLUM_USER: gpadmin
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gpadmin -d dwh"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - greenplum_data:/data
+      - ./greenplum/init:/docker-entrypoint-initdb.d:ro
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    profiles: ["local-vllm"]
+    command: ["--model", "meta-llama/Meta-Llama-3.1-8B-Instruct", "--port", "8000"]
+    ports: ["8000:8000"]
+    environment:
+      VLLM_WORKER_CONCURRENCY: 1
+      VLLM_LOGGING_LEVEL: INFO
+
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    env_file:
+      - ./.env
+    depends_on:
+      - qdrant
+      - meilisearch
+      - greenplum
+    ports: ["8080:8080"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ../configs:/app/configs:ro
+      - ../datasets:/app/datasets:ro
+
+  worker:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+    env_file:
+      - ./.env
+    depends_on:
+      - qdrant
+      - meilisearch
+    command: ["python", "-m", "apps.worker.build_index", "--ddl", "/app/datasets/schema_demo/schema.sql"]
+    volumes:
+      - ../configs:/app/configs:ro
+      - ../datasets:/app/datasets:ro
+
+volumes:
+  qdrant_data:
+  meili_data:
+  greenplum_data:

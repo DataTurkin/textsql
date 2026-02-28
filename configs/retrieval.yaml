@@ -1,0 +1,15 @@
+qdrant:
+  collection: schema_chunks
+  top_k: 24
+bm25:
+  index: schema_bm25
+  top_k: 50
+rerank:
+  model: BAAI/bge-reranker-large
+  final_k: 12
+mmr:
+  lambda: 0.4
+weights:
+  table_name: 0.5
+  column_name: 0.3
+  synonyms: 0.2
